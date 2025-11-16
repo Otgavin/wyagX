@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wyagX"
+version = "0.1.0"
+description = "WyagX：简化版 Git 工具，教学演示核心仓库与对象操作。"
+requires-python = ">=3.11"
+authors = [
+    { name = "Otgavin" }
+]
+dependencies = [
+    "typer>=0.9",
+    "tomli-w>=1.0",
+    "openai>=1.30.0",
+]
+
+[project.scripts]
+wyagX = "wyagX:main"
+
+[tool.setuptools.packages.find]
+include = ["wyagX"]
